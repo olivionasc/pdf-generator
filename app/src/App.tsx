@@ -113,7 +113,7 @@ function App() {
           <div className="xp-title-bar h-[25px] flex justify-between items-center px-[3px] rounded-t-[7px] text-white select-none">
             <div className="flex items-center gap-[4px] font-bold text-[12px] ml-[2px]">
               <span className="text-[14px] leading-none">📄</span>
-              <span className="drop-shadow-md tracking-wide">Gerador de PDFs</span>
+              <span className="drop-shadow-md tracking-wide" style={{ color: 'white', fontWeight: 'bold', WebkitTextStroke: '0.5px black', textShadow: '-1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000' }}>Gerador de PDFs</span>
             </div>
             <div className="flex gap-[2px] mr-[2px]">
               <button className="w-[21px] h-[21px] bg-[#d4d0c8] text-black font-bold text-[10px] flex items-center justify-center xp-border active:xp-border-pressed hover:bg-[#e4e0d8] focus:outline-none rounded-[2px] leading-none pb-[5px]">_</button>
@@ -135,7 +135,7 @@ function App() {
             <div className="flex items-center gap-[10px]">
               <div className="text-[32px] text-green-700 leading-none">📄</div>
               <div>
-                <h1 className="font-bold text-[13px] leading-tight">Gerador de PDFs</h1>
+                <h1 className="font-bold text-[13px] leading-tight text-white">Gerador de PDFs</h1>
                 <p className="text-[11px] text-gray-700 mt-[2px]">Crie arquivos PDF com texto aleatório instantaneamente.</p>
               </div>
             </div>
